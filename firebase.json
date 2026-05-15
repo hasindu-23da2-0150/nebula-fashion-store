@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fashionstoreapp--23da2-0150",
+          "appId": "1:948616872930:android:466dd3b5d6646b5d606fbb",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fashionstoreapp--23da2-0150",
+          "configurations": {
+            "android": "1:948616872930:android:466dd3b5d6646b5d606fbb",
+            "ios": "1:948616872930:ios:d4d8952e7d5fdb59606fbb",
+            "macos": "1:948616872930:ios:d4d8952e7d5fdb59606fbb",
+            "web": "1:948616872930:web:047ea480d1087614606fbb",
+            "windows": "1:948616872930:web:887e50479390b9c8606fbb"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-south1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

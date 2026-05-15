@@ -1,0 +1,68 @@
+# ============================================================
+# PROJECT: Fashion Store Mobile Application
+# Module: CIT211 Mobile Software Development
+# Student: 23DA2–0150 | R.M. Hasindu Chamath Dilmina
+# ============================================================
+
+name: fashion_store_app
+description: "A complete e‑commerce application for fashion store products."
+publish_to: 'none'               # Prevents accidental publishing to pub.dev
+version: 1.0.0+1                 # App version (1.0.0) and build number (1)
+
+environment:
+  sdk: ^3.11.3                   # Minimum Dart SDK version
+
+# ------------------------------------------------------------
+# DEPENDENCIES – packages required for the app to run
+# ------------------------------------------------------------
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔥 FIREBASE (backend services)
+  firebase_core: ^3.13.0         # Core Firebase functionality
+  firebase_auth: ^5.5.0          # Email/Password authentication
+  cloud_firestore: ^5.6.5        # Firestore database (products, users, orders)
+  firebase_storage: ^12.4.4      # Storage for profile pictures
+
+  # 🎨 UI STYLING
+  carousel_slider: ^5.1.2        # Hero image carousel
+  google_fonts: ^6.1.0           # Poppins font (used globally)
+  badges: ^3.1.2                 # Cart badge
+  flutter_rating_bar: ^4.0.1     # Star rating widget
+  shimmer: ^3.0.0                # Loading skeleton effect
+  smooth_page_indicator: ^1.1.0  # Dot indicators for carousels
+
+  # 🧠 STATE MANAGEMENT & LOCAL STORAGE
+  provider: ^6.0.5               # Provider state management
+  shared_preferences: ^2.2.2     # Local cart persistence (fallback)
+  intl: ^0.18.1                  # Date formatting
+
+  # 📸 IMAGE PICKER (for profile picture upload)
+  image_picker: ^1.0.4
+
+  # 🍎 STANDARD ICONS
+  cupertino_icons: ^1.0.8
+
+# ------------------------------------------------------------
+# DEV DEPENDENCIES – only used during development & testing
+# ------------------------------------------------------------
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0          # Linting rules (good practice)
+
+# ------------------------------------------------------------
+# FLUTTER CONFIGURATION
+# ------------------------------------------------------------
+flutter:
+  uses-material-design: true     # Use Material Icons
+
+  # ----------------------------------------------------------
+  # 🔍 ASSET DECLARATIONS
+  #    No local assets, fonts, or images are manually added.
+  #    – Poppins font is fetched via the google_fonts package (no local .ttf files).
+  #    – All product images use external URLs (from Firestore).
+  #    – Profile pictures are uploaded to Firebase Storage (no local assets).
+  #    – The app contains no local images or custom font files.
+  # ----------------------------------------------------------

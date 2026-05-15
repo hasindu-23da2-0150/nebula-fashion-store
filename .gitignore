@@ -1,0 +1,42 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+
+# Android
+android/local.properties
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/key.properties
+android/app/google-services.json
+
+# iOS
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/Runner.xcworkspace/
+*.xcworkspace
+
+# VS Code
+.vscode/
+
+# Below these `SENSITIVE FILES` not upload to GitHub for security purposes.
+# Understand my API keys will be public. but In video demonstartion I already show them.
+lib/firebase_options.dart
+google-services.json
+GoogleService-Info.plist
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
